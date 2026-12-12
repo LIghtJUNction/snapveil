@@ -1,5 +1,9 @@
 # SnapVeil
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1425049493.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872222745&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 **拦截 Android 的标准截屏通知，并提供不写入公共相册的私有截屏命令。**
 
 当前版本以 [`kam.toml`](kam.toml) 的 `[prop]` 为准；使用 [Kam](https://github.com/MemDeco-WG/Kam) 构建。
